@@ -46,9 +46,9 @@ Research shows that listening to music can improve mood, memory, and even brain 
 
 
 🌐 [Persian Telegram Courses](https://rentry.co/sn66v) - Persian Courses Index
-    [git_ir](https://t.me/tapeshmusic_com) - Programming Courses
-    [TapeshMusic](https://tapeshmusic.com/new-tracks/) - Iranian Music
-    [BlogskyMusic](https://webnewsco.blogsky.com/)
-    [amoozeshieha](https://amoozeshieha.viblog.ir/) - viblog
-    [topsmusics](https://topsmusics.nasrblog.ir/) - topsmusics
-    [Hostdl](https://hostdl.com/) - webHosting
+[git_ir](https://t.me/tapeshmusic_com) - Programming Courses
+[TapeshMusic](https://tapeshmusic.com/new-tracks/) - Iranian Music
+[BlogskyMusic](https://webnewsco.blogsky.com/)
+[amoozeshieha](https://amoozeshieha.viblog.ir/) - viblog
+[topsmusics](https://topsmusics.nasrblog.ir/) - topsmusics
+[Hostdl](https://hostdl.com/) - webHosting
